@@ -1,0 +1,1 @@
+* [REST APIs resource naming strategy](https://github.com/paoespinozarias/oatapi/wiki/ResourceNamingStrategy)
