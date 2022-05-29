@@ -1,5 +1,3 @@
-# REST APIs resource naming strategy
-
 REST APIs follow a resource identifier design (aka resource naming) strategy with URIs.  A generic URI syntax, according to [1], has the following structure: 
 
 `URI = scheme "://" authority "/" path [ "?" query ] [ "#" fragment ]`. 
